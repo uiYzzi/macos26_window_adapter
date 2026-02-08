@@ -1,0 +1,9 @@
+[package]
+name = "macos26-window-adapter"
+version = "0.1.0"
+edition = "2024"
+description = "Window adapter for macOS 26+ modern window design with rounded corners and traffic light positioning"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6"
+raw-window-handle = "0.6"
